@@ -1,24 +1,24 @@
-fastapi==0.139.0
-uvicorn[standard]==0.51.0
-python-dotenv==1.2.2
-supabase==2.31.0
-anthropic==0.116.0
-pydantic==2.13.4
-email-validator==2.3.0
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-dotenv==1.2.4
+supabase==2.34.1
+anthropic==2.14.0
+pydantic==2.14.4
+email-validator==2.4.0
 sendgrid==6.12.5
-boto3==1.43.108
-httpx==0.28.1
+boto3==1.44.13
+httpx==0.29.0
 # Transitive floors for security fixes (not imported directly):
 # anyio <4.14.2 (CVE-2026-63374, -64847, -63349), via anthropic/httpx/starlette;
 # pyjwt <2.15.0 (CVE-2026 batch), via supabase-auth.
-anyio>=4.14.2
+anyio>=4.16.0
 pyjwt>=2.15.0
 # Read-only public agent context (official MCP SDK and GraphQL execution engine).
-mcp==1.30.0
-graphql-core==3.2.12
+mcp==2.3.0
+graphql-core==3.3.2
 # Existing CI audit blockers: fixed upstream transitive versions.
-multidict>=6.9.1,<7
+multidict>=7.2.1,<8
 werkzeug>=3.1.9
-openai-agents==0.23.1
+openai-agents==0.26.0
 # Explicit tool argument validation at the agent boundary.
 jsonschema==4.26.0
